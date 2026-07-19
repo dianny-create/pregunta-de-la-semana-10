@@ -1,0 +1,5 @@
+Evento: caundo un usuario envia un nuevo reporte en el sistema 
+Accion: n8n detecta el reporte y envia una notificacion a un grupo de telegram 
+mensaje a telegram: nuevos reporte registrado. revisar la plataforma para mas detalle 
+Infromacion que no debe enviarse por seguridad: nombre completo, numeros de documento,
+contraseñas, direccion, telefonos y cualquier dato personal o sensible 

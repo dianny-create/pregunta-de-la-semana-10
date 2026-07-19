@@ -1,0 +1,8 @@
+1: como ciudadano quiero registrar una denuncia con foto
+y ubicacion para reportar un problema en mi comunidad
+
+2: como coordinador quiero recibir una notificacion cuando
+se registre una nueva denuncia para atenderla rapidamente 
+
+3: como miembro del equipo quiero consultar el estado de las 
+denuncias para hacer seguimiento a cada caso
